@@ -331,7 +331,6 @@ paket-files/
 *.sln.iml
 
 # IDE - VSCode
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -394,5 +393,8 @@ Temporary Items
 
 =======
 # Local
-.env
 dist
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
